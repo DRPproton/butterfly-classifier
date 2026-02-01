@@ -116,7 +116,7 @@ To run the Jupyter Notebook and perform the analysis, you'll need Python and som
 
 <hr />
 
-## Deploy a Docker container in AWS Lamvda, follow these steps:
+## Deploy a Docker container in AWS Lambda, follow these steps:
 
 Deploying a Docker image as a Lambda function in AWS involves several steps, including creating a Docker image, pushing it to Amazon Elastic Container Registry (ECR), and then configuring AWS Lambda to use this image. Here's a step-by-step guide to help you through the process:
 
